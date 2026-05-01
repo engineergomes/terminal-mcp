@@ -1,0 +1,15 @@
+{
+  "name": "terminal-mcp",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "openai": "^6.35.0",
+    "zod": "^4.4.1"
+  }
+}
